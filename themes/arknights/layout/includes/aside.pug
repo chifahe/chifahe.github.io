@@ -1,10 +1,11 @@
 aside
   #about
-    a(href=config.root)#logo
-      img(src= asideLogo, alt= config.title || config.author || "Logo", style= {
-        margin: theme.aside.logo_margin,
-        'border-radius': theme.aside.logo_border_radius
-      })
+    if asideLogo
+      a(href=config.root)#logo
+        img(src= asideLogo, alt= config.title || config.author || "Logo", style= {
+          margin: theme.aside.logo_margin,
+          'border-radius': theme.aside.logo_border_radius
+        })
     h1#Dr
       a(href= theme.aside.dr)= config.author
     #description

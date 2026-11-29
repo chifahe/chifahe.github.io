@@ -5,10 +5,10 @@
 # Site
 title: chifahe
 subtitle: '记录与笔记'
-description: ''
-keywords:
+description: '折腾记录：漫画翻译、本地模型、工具链调优'
+keywords: 漫画翻译, 本地模型, 调优, 折腾
 author: chifahe
-language: zh-CN
+language: zh-cn
 timezone: Asia/Shanghai
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'

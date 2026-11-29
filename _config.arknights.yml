@@ -17,39 +17,34 @@ build_time: false # 是否开启构建时间显示，开启后会在生成的站
 
 # <body> 背景图片链接
 background_image:
-  dark: https://ak.hypergryph.com/assets/index/images/ak/pc/bk.jpg # 暗色模式
-  light: /img/bk.jpg # 亮色模式
+  dark: # 暗色模式，留空则用主题默认底色
+  light: # 亮色模式
 
 # 页面 Referrer 策略，留空不设置，详见 README.md
 referrer:
 
 # 导航栏
 menu:
-  Home: ""
-  # About: about/
-  # Contact: contact/
-  Archives: archives/
+  首页: ""
+  归档: archives/
 
 # 侧边栏
 aside:
   in_left: false # 侧边栏在左 true / false
-  logo: https://ak.hypergryph.com/assets/index/images/ak/pc/faction/1.png #图片链接，建议 1:1 比例
+  logo: #图片链接，建议 1:1 比例
   logo_margin: 0 # 为 Logo 图片设置 CSS margin 属性值，参考：https://developer.mozilla.org/zh-CN/docs/Web/CSS/margin
-  logo_border_radius: 0 # 为 Logo 图片设置 CSS border-radius 属性值，参考：https://developer.mozilla.org/zh-CN/docs/Web/CSS/border-radius
+  logo_border_radius: 12 # 为 Logo 图片设置 CSS border-radius 属性值，参考：https://developer.mozilla.org/zh-CN/docs/Web/CSS/border-radius
   dr: / # 侧边栏 Dr. 链接
   icp: # ICP 备案号，与版权声明相同，但会链接到 https://beian.miit.gov.cn/
   copyright: # 版权声明、备案号等，可自定义键值，不想显示则留空
-    # 萌:
-    #   萌ICP备XXXXXXXX号: https://icp.gov.moe/?keyword=XXXXXXXX
-    # copyright:
-    #   CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
 
 # 社交链接
 # 格式：链接 || 图标
 # 图标支持链接与 FontAwesome
 # FontAwesome 格式可用图标参考：https://fontawesome.com/icons
 social:
-  # GitHub: https://github.com/yourname || fab fa-github
+  GitHub: https://github.com/chifahe || fab fa-github
+  BiliBili: https://space.bilibili.com/1879476795 || fa-brands fa-bilibili
   # E-Mail: mailto:yourname@gmail.com || fa fa-envelope
   # BiliBili: https://space.bilibili.com/0000000 || fa-brands fa-bilibili
   # Weibo: https://weibo.com/yourname || fab fa-weibo
@@ -96,8 +91,8 @@ search:
 
 # 背景音乐
 bgm:
-  enable: true
-  autoplay: true
+  enable: false
+  autoplay: false
   loop: true
   src: /audio/bgm.mp3
 
